@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🤖 Tic-Tac-Toe AI</h1>
+
+    <p class="subtitle">
+        Human (X) vs AI (O)
+    </p>
+
+    <!-- Scoreboard -->
+    <div class="scoreboard">
+        <div>Player: <span id="playerScore">0</span></div>
+        <div>AI: <span id="aiScore">0</span></div>
+        <div>Draw: <span id="drawScore">0</span></div>
+    </div>
+
+    <!-- Status -->
+    <p id="status">Your Turn</p>
+
+    <!-- Difficulty -->
+    <div style="margin-bottom:15px;">
+        <label><b>Difficulty:</b></label>
+
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+    </div>
+
+    <!-- Game Board -->
+    <div id="board">
+
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+
+    </div>
+
+    <!-- Buttons -->
+    <div>
+
+        <button onclick="restartGame()">
+            🔄 Restart Game
+        </button>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+
+    <!-- Project Information -->
+    <div style="margin-top:20px;">
+
+        <h3>Project Features</h3>
+
+        <p>
+            ✅ Human vs AI Gameplay
+        </p>
+
+        <p>
+            ✅ Minimax Algorithm
+        </p>
+
+        <p>
+            ✅ Unbeatable AI
+        </p>
+
+        <p>
+            ✅ Score Tracking
+        </p>
+
+        <p>
+            ✅ Difficulty Levels
+        </p>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        Created by Mahima Tehlani | AI Internship Project
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
